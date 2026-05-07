@@ -195,3 +195,4 @@
 /Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/API/bin/Debug/net10.0/Swashbuckle.AspNetCore.Swagger.dll
 /Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerGen.dll
 /Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/API/bin/Debug/net10.0/Swashbuckle.AspNetCore.SwaggerUI.dll
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/API/obj/Debug/net10.0/API.sourcelink.json

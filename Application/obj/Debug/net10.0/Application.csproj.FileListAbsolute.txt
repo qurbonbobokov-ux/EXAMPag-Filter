@@ -13,3 +13,4 @@
 /Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/refint/Application.dll
 /Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.pdb
 /Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/ref/Application.dll
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.sourcelink.json
