@@ -1,0 +1,15 @@
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/bin/Debug/net10.0/Application.deps.json
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/bin/Debug/net10.0/Application.dll
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/bin/Debug/net10.0/Application.pdb
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/bin/Debug/net10.0/Domain.dll
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/bin/Debug/net10.0/Domain.pdb
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.csproj.AssemblyReference.cache
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.GeneratedMSBuildEditorConfig.editorconfig
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.AssemblyInfoInputs.cache
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.AssemblyInfo.cs
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.csproj.CoreCompileInputs.cache
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Applicat.44B5EDA2.Up2Date
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.dll
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/refint/Application.dll
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/Application.pdb
+/Users/user/Desktop/DOTNET/05.05.2026.Filtering/EXAM/Application/obj/Debug/net10.0/ref/Application.dll
